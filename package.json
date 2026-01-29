@@ -1,0 +1,28 @@
+{
+  "name": "hoodi-faucet-bot",
+  "version": "1.0.0",
+  "description": "hoodi faucet",
+  "keywords": [
+    "ETH",
+    "hoodi",
+    "faucet",
+    "bot",
+    "free"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "thetechmarshall"
+  },
+  "license": "ISC",
+  "author": "Marshall",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@vercel/kv": "^3.0.0",
+    "ethers": "^6.16.0",
+    "node-telegram-bot-api": "^0.63.0"
+  }
+}
